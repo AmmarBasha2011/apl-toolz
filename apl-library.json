@@ -1,0 +1,20 @@
+{
+  "name": "toolz",
+  "package": "toolz",
+  "version": "1.0.0",
+  "title": "مكتبة toolz — أدوات البرمجة الوظيفية للغة APL",
+  "description": "أدوات البرمجة الوظيفية. كلمات عربية للغة APL تلف حزمة toolz.",
+  "entry": "toolz_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "toolz"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "toolz"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-toolz"
+}
